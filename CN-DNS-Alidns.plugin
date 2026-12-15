@@ -2,10 +2,10 @@
 #!desc=Use AliDNS DoH for China domains from v2fly/domain-list-community geosite:cn
 #!source=https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/cn
 #!doh=https://223.5.5.5/dns-query
-#!suffix_rules=6708
+#!suffix_rules=6707
 #!exact_rules=79
 #!ignored_rules=3
-#!updated=2026-12-14 08:59:06 UTC
+#!updated=2026-12-15 14:58:38 UTC
 
 [Host]
 account-cn.alibabacloud.com = server:https://223.5.5.5/dns-query
@@ -837,8 +837,6 @@ ykimg.alicdn.com = server:https://223.5.5.5/dns-query
 *.8btc.com = server:https://223.5.5.5/dns-query
 8m2.net = server:https://223.5.5.5/dns-query
 *.8m2.net = server:https://223.5.5.5/dns-query
-900.la = server:https://223.5.5.5/dns-query
-*.900.la = server:https://223.5.5.5/dns-query
 900cha.com = server:https://223.5.5.5/dns-query
 *.900cha.com = server:https://223.5.5.5/dns-query
 91.com = server:https://223.5.5.5/dns-query
