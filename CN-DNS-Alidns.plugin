@@ -2,10 +2,10 @@
 #!desc=Use AliDNS DoH for China domains from v2fly/domain-list-community geosite:cn
 #!source=https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/cn
 #!doh=https://223.5.5.5/dns-query
-#!suffix_rules=6710
+#!suffix_rules=6712
 #!exact_rules=79
 #!ignored_rules=3
-#!updated=2026-12-18 23:43:49 UTC
+#!updated=2026-12-19 23:05:33 UTC
 
 [Host]
 account-cn.alibabacloud.com = server:https://223.5.5.5/dns-query
@@ -4593,6 +4593,10 @@ fixdown.com = server:https://223.5.5.5/dns-query
 *.fixdown.com = server:https://223.5.5.5/dns-query
 fjsen.com = server:https://223.5.5.5/dns-query
 *.fjsen.com = server:https://223.5.5.5/dns-query
+flashcat.cloud = server:https://223.5.5.5/dns-query
+*.flashcat.cloud = server:https://223.5.5.5/dns-query
+flashduty.com = server:https://223.5.5.5/dns-query
+*.flashduty.com = server:https://223.5.5.5/dns-query
 fliggy.com = server:https://223.5.5.5/dns-query
 *.fliggy.com = server:https://223.5.5.5/dns-query
 fliggy.hk = server:https://223.5.5.5/dns-query
