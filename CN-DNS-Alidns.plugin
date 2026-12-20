@@ -2,10 +2,10 @@
 #!desc=Use AliDNS DoH for China domains from v2fly/domain-list-community geosite:cn
 #!source=https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/cn
 #!doh=https://223.5.5.5/dns-query
-#!suffix_rules=6712
+#!suffix_rules=6714
 #!exact_rules=79
 #!ignored_rules=3
-#!updated=2026-12-19 23:05:33 UTC
+#!updated=2026-12-20 23:37:08 UTC
 
 [Host]
 account-cn.alibabacloud.com = server:https://223.5.5.5/dns-query
@@ -10007,6 +10007,8 @@ steam302.xyz = server:https://223.5.5.5/dns-query
 *.steam302.xyz = server:https://223.5.5.5/dns-query
 steampp.net = server:https://223.5.5.5/dns-query
 *.steampp.net = server:https://223.5.5.5/dns-query
+stepfun.com = server:https://223.5.5.5/dns-query
+*.stepfun.com = server:https://223.5.5.5/dns-query
 stkfanli.com = server:https://223.5.5.5/dns-query
 *.stkfanli.com = server:https://223.5.5.5/dns-query
 sto-express.com = server:https://223.5.5.5/dns-query
@@ -11077,6 +11079,8 @@ unisemicon.com = server:https://223.5.5.5/dns-query
 *.unisemicon.com = server:https://223.5.5.5/dns-query
 unisoc.com = server:https://223.5.5.5/dns-query
 *.unisoc.com = server:https://223.5.5.5/dns-query
+unisound.com = server:https://223.5.5.5/dns-query
+*.unisound.com = server:https://223.5.5.5/dns-query
 unispc.com = server:https://223.5.5.5/dns-query
 *.unispc.com = server:https://223.5.5.5/dns-query
 uniswdc.com = server:https://223.5.5.5/dns-query
