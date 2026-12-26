@@ -2,10 +2,10 @@
 #!desc=Use AliDNS DoH for China domains from v2fly/domain-list-community geosite:cn
 #!source=https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/cn
 #!doh=https://223.5.5.5/dns-query
-#!suffix_rules=6714
+#!suffix_rules=6716
 #!exact_rules=79
 #!ignored_rules=3
-#!updated=2026-12-25 00:18:03 UTC
+#!updated=2026-12-26 00:06:09 UTC
 
 [Host]
 account-cn.alibabacloud.com = server:https://223.5.5.5/dns-query
@@ -4965,6 +4965,8 @@ geely.com = server:https://223.5.5.5/dns-query
 *.geely.com = server:https://223.5.5.5/dns-query
 geetest.com = server:https://223.5.5.5/dns-query
 *.geetest.com = server:https://223.5.5.5/dns-query
+geevisit.com = server:https://223.5.5.5/dns-query
+*.geevisit.com = server:https://223.5.5.5/dns-query
 gei6.com = server:https://223.5.5.5/dns-query
 *.gei6.com = server:https://223.5.5.5/dns-query
 geilicdn.com = server:https://223.5.5.5/dns-query
@@ -5139,6 +5141,8 @@ gsadds.com = server:https://223.5.5.5/dns-query
 *.gsadds.com = server:https://223.5.5.5/dns-query
 gseen.com = server:https://223.5.5.5/dns-query
 *.gseen.com = server:https://223.5.5.5/dns-query
+gsensebot.com = server:https://223.5.5.5/dns-query
+*.gsensebot.com = server:https://223.5.5.5/dns-query
 gslbdns.com = server:https://223.5.5.5/dns-query
 *.gslbdns.com = server:https://223.5.5.5/dns-query
 gslbdns.net = server:https://223.5.5.5/dns-query
